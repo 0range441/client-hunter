@@ -1,0 +1,17 @@
+# local leads, state and logs
+logs/
+build/
+dist/
+data/leads.jsonl
+data/deleted.jsonl
+data/state.json
+data/heartbeat.json
+data/*.lock
+data/клиенты.txt
+data/клиенты_аудит.txt
+data/audit_report.txt
+data/clients_original_backup.txt
+config.json
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,11 @@
+{
+  "target_file": "data/клиенты.txt",
+  "audit_report": "data/клиенты_аудит.txt",
+  "population_min": 20000,
+  "population_max": 200000,
+  "radius_m": 7000,
+  "max_new_per_run": 12,
+  "max_leads": 300,
+  "hunter_interval_min": 30,
+  "audit_interval_min": 10
+}

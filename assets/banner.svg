@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="ClientHunter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040912"/><stop offset="0.55" stop-color="#081426"/><stop offset="1" stop-color="#0b1b2e"/>
+    </linearGradient>
+    <radialGradient id="cyan" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="green" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#34d399" stop-opacity="0.24"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="1280" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="1100" cy="20" r="290" fill="url(#cyan)"/>
+  <circle cx="1220" cy="290" r="260" fill="url(#green)"/>
+  <g opacity="0.55" stroke="#5eead4" stroke-opacity="0.14"><path d="M0 250H1280"/><path d="M0 275H1280"/><path d="M890 0V300"/><path d="M1010 0V300"/></g>
+  <rect x="64" y="54" width="58" height="58" rx="14" fill="url(#bar)"/>
+  <text x="93" y="94" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="800" fill="#04111d">CH</text>
+  <text x="140" y="95" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="3" fill="#5eead4">PYTHON · TKINTER · OPENSTREETMAP</text>
+  <text x="62" y="181" font-family="'Segoe UI', Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="1" fill="#e0f7ff">CLIENTHUNTER</text>
+  <text x="65" y="227" font-family="'Segoe UI', Arial, sans-serif" font-size="22" fill="#a9bfd7">Поиск малого бизнеса без сайта, аудит лидов и карточки клиентов</text>
+  <text x="65" y="265" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#67e8f9">2 агента · малые города России 20–200 тыс.· 3 статуса работы</text>
+  <g transform="translate(1000 74)" font-family="'Segoe UI', Arial, sans-serif">
+    <rect width="216" height="48" rx="24" fill="#06281f" stroke="#34d399" stroke-width="2"/>
+    <circle cx="23" cy="24" r="5" fill="#34d399"/><text x="38" y="30" font-size="16" font-weight="600" fill="#a7f3d0">открыто</text>
+    <rect y="60" width="216" height="48" rx="24" fill="#2a1e08" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="23" cy="84" r="5" fill="#f59e0b"/><text x="38" y="90" font-size="16" font-weight="600" fill="#fde68a">уведомлено</text>
+    <rect y="120" width="216" height="48" rx="24" fill="#2a0d15" stroke="#fb7185" stroke-width="2"/>
+    <circle cx="23" cy="144" r="5" fill="#fb7185"/><text x="38" y="150" font-size="16" font-weight="600" fill="#fecdd3">закрыто</text>
+  </g>
+</svg>
